@@ -1,5 +1,5 @@
 ### L-CARD E14 & E-502 + python 👋
-+ Библиотеки: ctypes, usb1
++ pip install: libusb1, matplotlib, numpy
 + Протестировано на платах: E14-440, E14-440D, L780, E-502
 + Python 3.8.6 32 bit:
   + lcio3_adc.py: пример работы АЦП E14, L780 используя функцию IoAsync для 4-х усилений (10, 2.5, 0.625, 0.1562);
